@@ -29,7 +29,7 @@ This version is Alpha code. It has been unit-tested (unit-test script included i
 
 If you want to be involved - please email [Tony Flury](mailto: anthony.flury@btinternet.com). There are various ways that you can be involved - Code development, beta-testers, documentation.
 
-If you join the team - please make sure you read [[Developers Guide]|https://github.com/TonyFlury/py-importjson/wiki/Developers-Guide]]
+If you join the team - please make sure you read [Developers Guide](https://github.com/TonyFlury/py-importjson/wiki/Developers-Guide)
 
 ## 6 Known Issues/Shortcomings
 
