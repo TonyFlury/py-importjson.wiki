@@ -1,6 +1,8 @@
 # Please Read Before editing the code
 There are two sets of instructions - doing a Development Change, and doing a Master merge. All changes are Development changes, unless there is a specific Issue raised to merge the change.
 
+We distinguish between the two different change types to provide an extra layer of control as to when changes make the master and get published to places like pypi. As a general rule, only mile-stoned versions of the master will be published to pypi. 
+
 Useful command to use during development are documented on the [Tools](https://github.com/TonyFlury/py-importjson/wiki/Tools) page.
 
 ## 1 Development Change
@@ -27,6 +29,7 @@ Useful command to use during development are documented on the [Tools](https://g
 
 ### 1 Before the Change
 * Raise an Issue proposing a master merge - and be certain that you specify all the Issue numbers that you intend to merge.
+* Mark each Issue to be merged with a "To be Merged" label and a milestone marker for the proposed release.
 
 ### 2 During the Edit
 * Pull the current master
