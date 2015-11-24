@@ -1,6 +1,8 @@
 # Please Read Before editing the code
 There are two sets of instructions - doing a Development Change, and doing a Master merge. All changes are Development changes, unless there is a specific Issue raised to merge the change.
 
+Useful command to use during development are documented on the [Tools](https://github.com/TonyFlury/py-importjson/wiki/Tools) page.
+
 ## 1 Development Change
 
 ### 1 Before the change
