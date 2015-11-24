@@ -7,8 +7,9 @@ Useful command to use during development are documented on the [Tools](https://g
 
 ### 1 Before the change
 * If there isn't an issue already, please create one so there is a record of what you are expecting to develop/fix
-* Do a pull request on the master branch only - don't pull a particular branch unless absolutely neccessary.
+* Fork the master branch only - don't fork a particular branch unless absolutely neccessary.
 * Make a local branch based on master - suggested naming - "Issue \<number\> - \<summary\>"
+* Mark the specific issue as assigned to you.
 
 ### 2 During editing
 * Make sure you edit changelog.py with a line describing your change, including the issue number - add it to the section for the next future release.
