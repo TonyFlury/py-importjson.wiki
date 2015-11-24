@@ -2,7 +2,8 @@
 
 ## Unit testing
 All Unit tests are implemented in test/test_importjson.py using the unittest package
-    > python test/test_importjson.py
+    
+    python test/test_importjson.py
 
 ## Coverage testing
 
@@ -12,6 +13,13 @@ All Unit tests are implemented in test/test_importjson.py using the unittest pac
 
 Within the browswer window check specifically for missed lines
 
+## Documentation
+To test that your README.rst edits are correct 
+
+    restview --strict README.rst
+
+Check the formatting in the browser window/tab
+
 ## Build
 ### Building a source package
 
@@ -20,9 +28,11 @@ Within the browswer window check specifically for missed lines
 The sdist should be added to GITHUB
 
 ### Building a python wheel
+
     python setup.py bdist_wheel
 
 ### Uploading to pypi
+
     twine upload dist/importjson-<version>-<info>.whl
 
 Info is currently "py2-none-any" - but that might change for future release - for instance if testing is completed against other python versions.
