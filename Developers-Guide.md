@@ -32,9 +32,9 @@ Useful command to use during development are documented on the [Tools](https://g
 * Mark each Issue to be merged with a "To be Merged" label and a milestone marker for the proposed release.
 
 ### 2 During the Edit
-* Pull the current master
-* Pull each branch listed in turn and merge - each branch should be rooted onto master - you can decide which order to merge them.
-* Create a new milestone on GitHub issues, and add milestone to all issues due to be merged.
+* Ensure your local master is up to date with remote master (i.e. the published code).
+* Fetch each remote branch listed in the Issue and and merge in turn.
+* As neccessary, create a new milestone on GitHub issues, and add milestone to all issues due to be merged.
 * Resolve conflicts etc as you go - and re-run all tests after each merge - confirm coverage measures.
 * Do a local commit after each successful merge
 * If you can't get a particular change to merge successfully then make a note of the relevant issue which can't be merged.
