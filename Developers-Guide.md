@@ -1,0 +1,44 @@
+# Please Read Before editing the code
+There are two sets of instructions - doing a Development Change, and doing a Master merge. All changes are Development changes, unless there is a specific Issue raised to merge the change.
+
+## 1 Development Change
+
+### 1 Before the change
+* If there isn't an issue already, please create one so there is a record of what you are expecting to develop/fix
+* Do a pull request on the master branch only - don't pull a particular branch unless absolutely neccessary.
+* Make a local branch based on master - suggested naming - "Issue <number> - <summary>"
+
+### 2 During editing
+* Make sure you edit changelog.py with a line describing your change, including the issue number - add it to the section for the next future release.
+* Don't edit version.py unless you are planning to do a specific merge of your changes into the master for the next release.
+* Make sure you add changes into the testscript(s) - current test_importjson.py
+* Make sure that the coverage of your code with your new tests is > 98%; In the code add comments to any line not covered.
+* If your code change adds a new feature to the JSON format, consider adding something to the examples directory
+* Update the README.rst with any relevant documentation. Test the formatting with restview.
+
+### 3 Releasing your change
+* Commit and push your development branch to repository - don't merge back to master. Please ensure that your remote branch follows the naming convention : "Issue <number> - <summary>"
+
+## 1 Master Merge
+
+### 1 Before the Change
+* Raise an Issue proposing a master merge - and be certain that you specify all the Issue numbers that you intend to merge.
+
+### 2 During the Edit
+* Pull the current master
+* Pull each branch listed in turn and merge - each branch should be rooted onto master - you can decide which order to merge them.
+* Resolve conflicts etc as you go - and re-run all tests after each merge - confirm coverage measures.
+* Do a local commit after each successful merge
+* If you can't get a particular change to merge successfully then make a note of the relevant issue which can't be merged.
+
+### 3 After all the merges
+* Edit version.py with new version number - and confirm that any version dependent tests still work.
+* Commit and push new master 
+* On GitHub:
+    * Create a new release - Make sure all the changes which have been merged - include issue numbers and summaries
+    * Mark all merged development branches as closed
+    * Mark all merged issues as solved
+    * Leave a comment against any issues which failed to merge
+    * use sdist to create a new distribution
+    * use twine to push this new distribution to pypi
+    * Check documentation on pypi
