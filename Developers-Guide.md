@@ -10,7 +10,7 @@ Useful command to use during development are documented on the [Tools](https://g
 ### 1 Before the change
 * If there isn't an issue already, please create one so there is a record of what you are expecting to develop/fix
 * Fork the master branch only - don't fork a particular branch unless absolutely neccessary.
-* Make a local branch based on master - suggested naming - "Issue \<number\> - \<summary\>"
+* Make a local branch based on master - suggested naming - "Issue_\<number\>--\<summary\>"
 * Mark the specific issue as assigned to you.
 
 ### 2 During editing
@@ -22,7 +22,7 @@ Useful command to use during development are documented on the [Tools](https://g
 * Update the README.rst with any relevant documentation. Test the formatting with restview.
 
 ### 3 Releasing your change
-* Commit and push your development branch to repository - don't merge back to master. Please ensure that your remote branch follows the naming convention : "Issue \<number\> - \<summary\>"
+* Commit and push your development branch to repository - don't merge back to master. Please ensure that your remote branch follows the naming convention : "Issue_\<number\>--\<summary\>"
 * On the Issue - add a "Fixed on branch" label to the issue, and add a comment to the Issue which states the name of the branch.
 
 ## 1 Master Merge
