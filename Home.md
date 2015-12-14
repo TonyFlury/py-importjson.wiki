@@ -23,7 +23,7 @@ Reduces the need for the developer to write boilerplate code to load/validate th
 
 ## 4 Status
 
-Current version is 0.0.1a6 
+Current version is 0.0.1a7 
 This version is Alpha code. It has been unit-tested (unit-test script included in the github source) with 99% coverage (one line not exercised).
 
 ## 5 Getting Involved
