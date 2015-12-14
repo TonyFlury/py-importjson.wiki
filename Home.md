@@ -17,8 +17,9 @@ Reduces the need for the developer to write boilerplate code to load/validate th
 
 ## 3 Availability
 
-* on github : [https://github.com/TonyFlury/py-importjson](https://github.com/TonyFlury/py-importjson)
-* on pypi : [https://pypi.python.org/pypi/importjson](https://pypi.python.org/pypi/importjson)
+* Documentation (on readthedocs.org) : [http://py-importjson.readthedocs.org/en/latest/]
+* Installable Package (on pypi) : [https://pypi.python.org/pypi/importjson](https://pypi.python.org/pypi/importjson)
+* Source Code (on github) : [https://github.com/TonyFlury/py-importjson](https://github.com/TonyFlury/py-importjson)
 
 ## 4 Status
 
