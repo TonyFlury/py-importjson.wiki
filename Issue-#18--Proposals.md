@@ -1,4 +1,4 @@
-# Issue 8 Proposals
+# Issue 18 Proposals
 
 ## 1 Problem statement
 **Strange constraints behaviour**
