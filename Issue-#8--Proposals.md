@@ -2,7 +2,7 @@
 
 ## 1 Problem statement
 **Attributes of base classes are not honoured**
-If one creates two classes A & B, and B is subclassed from A, then attribute which are common in both B and A are always implemented as new attributes of B - rather than setting values on the base class. To be truely functional there needs to be a away to specify whether the attributes defined on B are redefinitions of the attributes, or whether they are attributes of the base class, and constraints should be honoured. Issue 3 is related here.
+If one creates two classes A & B, and B is subclassed from A, then attribute which are common in both B and A do not accept the default values defined for class B, and they always have the default values defined for class A. Issue 3 is related here but from the opposite direction. This behaviour is clearly not the expected, as it is counter to the expected chain of inheritance.
 
 ## 2 Analysis
 In every class (whether subclassed or not), every instance attribute which is defined is implemented as a attribute or the class - whether or not an attribute of the same name has been declared on the parent class. 
